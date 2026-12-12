@@ -16,8 +16,11 @@ We will use: Scrum with DevOps habits, with 2-week sprints.
 
 Why it fits our project: Both CertiForge and PatchPilot serve student users whose needs will change once they try early versions, making short 2-week sprints and frequent classmate feedback a strong fit. Because CertiForge runs as a live online service handling student accounts and study data, we will add extra DevOps checks—automated tests, pull request reviews, and RA 10173 data privacy checks—before merging any release.
 
-## Sprint dates
-- **Sprint 0:** December 12, 2026 – January 10, 2027
-- **Sprint 1:** January 11, 2027 – January 24, 2027
-- **Sprint 2:** January 25, 2027 – February 7, 2027
-- **Sprint 3:** February 8, 2027 – February 21, 2027
+## Sprint Schedule
+
+| Sprint | Start Date | End Date | Duration | Goal |
+| :--- | :--- | :--- | :--- | :--- |
+| **Sprint 0** | December 12, 2026 | January 10, 2027 | 4 weeks (setup) | Project selection, working agreement, process definition, user interview planning, and interview execution |
+| **Sprint 1** | January 11, 2027 | January 24, 2027 | 2 weeks | Core CertiForge MVP (flashcard creation and study session mode) |
+| **Sprint 2** | January 25, 2027 | February 7, 2027 | 2 weeks | AI flashcard generator, practice quiz mode, and progress tracking |
+| **Sprint 3** | February 8, 2027 | February 21, 2027 | 2 weeks | Testing, bug fixes, UI polish, and final deployment |
