@@ -28,9 +28,13 @@
 
 ### 1. Which Agile value from the Manifesto will be hardest for your team, and why?
 - **Axeil Achia M. Escabal (@AxeilAchia-Escabal):** Responding to change over following a plan will likely be the hardest value for me because we have fixed class deadlines and other third-year CS coursework alongside this project. When user interviews reveal new feature requests for CertiForge, it will take discipline to reprioritize our backlog instead of sticking rigidly to our initial plan or overloading a sprint.
+- **Hoby Ace Jericho Josol (@milkfish1010):** Responding to change over following a plan will be hardest for me. User feedback can expose better features, but fixed class deadlines limit our time. I will protect the product goal by reprioritizing the backlog with the team instead of adding every request.
 
 ### 2. Which risk did the AI get wrong or exaggerate, and how did you know?
 - **Axeil Achia M. Escabal (@AxeilAchia-Escabal):** Copilot exaggerated the risk of heavy enterprise-scale server downtime and high cloud infrastructure costs during our first semester. Because CertiForge is an MVP tested by a small group of BSCS/BSIT students at UPHSD Molino on free-tier hosting, massive traffic scaling is not an immediate threat compared to AI flashcard accuracy and RA 10173 data privacy.
+- **Hoby Ace Jericho Josol (@milkfish1010>):** The AI exaggerated the risk of high cloud costs and major server downtime. CertiForge is a small MVP for a limited group of students, so free-tier hosting is enough for now. The stronger risks are incorrect AI answers, account privacy, and schedule delays.
+
 
 ### 3. What will your Scrum Master do if a task is stuck in In Progress for too long?
 - **Axeil Achia M. Escabal (@AxeilAchia-Escabal):** As the Sprint 1 Scrum Master, if a card stays in In Progress past two days without updates, I will message the assignee to identify what is blocking them. Depending on the issue, I will pair them with another developer, break the task into smaller subtasks, or coordinate a scope adjustment with the Product Owner before the sprint deadline.
+- **Hoby Ace Jericho Josol (@milkfish1010):** If a task stays In Progress for two days without progress, I will ask the assignee for the exact blocker. I will pair them with another developer, split the task, or move work to another sprint. If the blocker affects scope or deadlines, I will bring the issue to the Product Owner for a clear decision.
