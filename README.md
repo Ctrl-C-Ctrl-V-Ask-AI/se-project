@@ -2,8 +2,8 @@
 
 ### Sprint 1 Roles
 - **Product Owner:** Axeil Achia M. Escabal (@AxeilAchia-Escabal)
-- **Scrum Master:** Hoby Ace Jericho Josol (@<hoby-github-handle>)
-- **Developers:** Aahron Garcia (@Garcia-Aahron), Christian Ezekiel Carvajal (@MilkFish1010), John Miko Sarsalijo (@<miko-github-handle>)
+- **Scrum Master:** Hoby Ace Jericho Josol (@Milkfish1010)
+- **Developers:** Aahron Garcia (@Garcia-Aahron), John Miko Sarsalijo (Copiem)
 
 
 ### Team Rules
