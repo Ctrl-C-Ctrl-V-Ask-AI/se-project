@@ -23,3 +23,14 @@
 - [ ] No API keys, passwords, tokens, or personal user data are exposed in the repository
 - [ ] README.md or relevant project documentation is updated if features or setup steps changed
 - [ ] Any AI assistance used during the task is logged in AI_LOG.md
+
+## Team Reflection
+
+### 1. Which Agile value from the Manifesto will be hardest for your team, and why?
+- **Axeil Achia M. Escabal (@AxeilAchia-Escabal):** Responding to change over following a plan will likely be the hardest value for me because we have fixed class deadlines and other third-year CS coursework alongside this project. When user interviews reveal new feature requests for CertiForge, it will take discipline to reprioritize our backlog instead of sticking rigidly to our initial plan or overloading a sprint.
+
+### 2. Which risk did the AI get wrong or exaggerate, and how did you know?
+- **Axeil Achia M. Escabal (@AxeilAchia-Escabal):** Copilot exaggerated the risk of heavy enterprise-scale server downtime and high cloud infrastructure costs during our first semester. Because CertiForge is an MVP tested by a small group of BSCS/BSIT students at UPHSD Molino on free-tier hosting, massive traffic scaling is not an immediate threat compared to AI flashcard accuracy and RA 10173 data privacy.
+
+### 3. What will your Scrum Master do if a task is stuck in In Progress for too long?
+- **Axeil Achia M. Escabal (@AxeilAchia-Escabal):** As the Sprint 1 Scrum Master, if a card stays in In Progress past two days without updates, I will message the assignee to identify what is blocking them. Depending on the issue, I will pair them with another developer, break the task into smaller subtasks, or coordinate a scope adjustment with the Product Owner before the sprint deadline.
