@@ -1,4 +1,4 @@
-# AI Usage Log
+# AI Usage Log:
 
 ## Entry 1 - Week 2 Risk Review
 
